@@ -1,0 +1,21 @@
+{
+  "email": {
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "sender": "your_email@example.com",
+    "password": "APP_PASSWORD_OR_ENV",
+    "default_recipient": "recipient@example.com"
+  },
+  "file_organizer": {
+    "source_dir": "/path/to/watch",
+    "target_dir": "/path/to/organized"
+  },
+  "monitor": {
+    "cpu_threshold_percent": 90,
+    "memory_threshold_percent": 85,
+    "interval_seconds": 5
+  },
+  "logging": {
+    "level": "INFO"
+  }
+}

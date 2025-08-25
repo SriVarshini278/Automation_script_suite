@@ -1,0 +1,21 @@
+{
+  "email": {
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "sender": "varshinisuresh278@gmail.com",
+    "password": "jwrp eoyk ennx hrma",
+    "default_recipient": "stv27082005@gmail.com"  
+  },
+  "file_organizer": {
+    "source_dir": "C:/Users/Varsh/Downloads",  
+    "target_dir": "C:/Users/Varsh/Organized_Files"  
+  },
+  "monitor": {
+    "cpu_threshold_percent": 90,
+    "memory_threshold_percent": 85,
+    "interval_seconds": 5
+  },
+  "logging": {
+    "level": "INFO"
+  }
+}
